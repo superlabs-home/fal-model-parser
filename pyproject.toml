@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fal-model-parser"
+version = "0.0.0"
+description = "FAL model price parsing utilities"
+authors = [{ name = "Stepan Oleksiuk" }]
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fal_parser*"]
+exclude = ["tests*"]
