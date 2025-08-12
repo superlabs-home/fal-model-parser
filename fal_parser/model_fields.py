@@ -4,6 +4,6 @@ def enrich_base_fields(model):
         "visible": True,
         "internal_name": model["id"],
         "settings": {},
-        "generation_price_internal": {},
-        "generation_price_user": {},
+        "internal_cost": {},
+        "external_cost": {},
     }
